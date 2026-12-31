@@ -1,0 +1,28 @@
+# 验收记录 · 第 1 轮
+
+## 第 1 轮（2026-12-31）
+
+| 验收标准 | 判定条件（抄闸门 A1 一句话） | 负责人 | 证据（测试文件 / 命令输出 / 提交） | 判定 | 验收员 |
+|---|---|---|---|---|---|
+| AC-1.1 | 列表只返回在售且有库存的图书 | 唐浩泉 | `tests/iter-01-browse.test.js:37`；docs/iter-01/evidence.md | □通过 □未通过 | |
+| AC-1.2 | 组合筛选与价格升序 | 简阳 | `tests/iter-01-browse.test.js:58`；docs/iter-01/evidence.md | □通过 □未通过 | |
+| AC-1.3 | 关键词 % 与 _ 按字面匹配 | 唐浩泉 | `tests/iter-01-browse.test.js:83`；docs/iter-01/evidence.md | □通过 □未通过 | |
+
+> 本组自测：`pnpm exec vitest run` 对应测试全绿；`node tools/ac-coverage.mjs --iter 1` 全过（红证据为 red waived：原版先于测试存在，用变异反向验证替代，详见 docs/iter-01/evidence.md）。判定与验收员签名留待另一组互验后填写，本组不代签。
+
+---
+
+## 未通过 / 阻断项
+
+| 验收标准 | 为什么未通过 | 属阻断吗 | 处置（修 / 记入 retro 下轮候选） |
+|---|---|---|---|
+| 无 | —— | —— | —— |
+
+---
+
+## 本轮覆盖自检
+
+- [x] 闸门 A 区每条 AC 都出现在本表（一条不漏）
+- [x] 每条的证据指向真实测试文件与 evidence.md，不是口头说通过
+- [x] `node tools/ac-coverage.mjs --iter 1` 全绿（豁免已写 ≥6 字理由）
+- [x] 负责人列两人都有（判据岗轮换见整体迭代计划 §4）

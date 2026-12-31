@@ -1,0 +1,27 @@
+﻿拾卷 SHIJUAN BOOKS · 二手书交易平台（可运行分发包）
+
+一、怎么打开（Windows 电脑）
+1. 把整个 shijuan-books 文件夹解压到任意目录（路径不要含中文也可运行）。
+2. 双击“启动网站.bat”。
+3. 浏览器会自动打开 http://localhost:3000（若 3000 端口被占用会自动顺延，以命令行窗口显示的地址为准）。
+4. 关闭命令行窗口，或在窗口里按 Ctrl+C，即可停止网站。
+
+二、体验账号（密码均为 123456）
+买家：buyer@shijuan.cn
+卖家：seller@shijuan.cn
+其他演示账号：seller2@shijuan.cn、seller3@shijuan.cn、seller4@shijuan.cn、reader1@shijuan.cn
+
+三、电脑没装 Node.js 也能运行
+包内 runtime/node.exe 已附带 Node.js 22 运行时，Windows 电脑无需另外安装任何软件，双击“启动网站.bat”即可。
+若在 macOS / Linux 上运行，安装 Node.js 22+ 后在本目录执行：node --disable-warning=ExperimentalWarning server/index.js
+
+四、手机/局域网访问
+服务监听 0.0.0.0:3000，同一 Wi-Fi 下的手机可用 http://电脑的局域网IP:3000 访问。
+
+五、数据与重置
+演示数据在 data/shijuan.db；执行 npm run db:reset 可恢复初始演示数据。
+上传图片保存在 data/uploads/。
+
+六、其他系统（macOS / Linux）
+安装 Node.js 22+ 后，在本目录执行：
+node --disable-warning=ExperimentalWarning server/index.js

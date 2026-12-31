@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+*.db
+*.db-shm
+*.db-wal
+data/
+uploads/
+.env
+.env.*
+*.key
+*.pem
+.tmp/
+.workbuddy/
+.trace-iter
+.DS_Store
