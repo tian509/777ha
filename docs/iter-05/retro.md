@@ -16,4 +16,4 @@
 
 ## 分工
 
-- 判据岗 / 集成+门禁岗按《整体迭代计划》§4 轮换；本轮闸门签字人与 git 提交见 `git log`。
+- 判据岗 / 集成+门禁岗按《整体迭代计划》§4 轮换；本轮闸门签字见 `docs/iter-05/gate.md`，证据见 `docs/iter-05/evidence.md` 与 `docs/trace/iter-05.jsonl`。
