@@ -50,3 +50,4 @@
 - 逐条 AC → 原版代码行：`docs/defense/code-map.md`
 - 组间互验交接：`docs/defense/peer-review-handoff.md`（复跑命令、逐条判定/对抗条目/签名与验收记录回填说明）
 - 变异现场演示：`docs/defense/mutation-demo.md` 与 `tools/mutation-demo.mjs`
+- 问答口径（五问 + 硬伤追问 + 红线）：`docs/defense/qa-prep.md`
