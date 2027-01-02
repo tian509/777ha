@@ -48,3 +48,5 @@
 - 证据：`docs/iter-01..05/evidence.md`（每轮变异红证据实跑输出）、验收记录/复盘/互验框架同目录
 - 测试：`tests/iter-01..05-*.test.js`（15 条，`node tools/ac-coverage.mjs --iter N` 逐轮通过）
 - 逐条 AC → 原版代码行：`docs/defense/code-map.md`
+- 组间互验交接：`docs/defense/peer-review-handoff.md`（复跑命令、逐条判定/对抗条目/签名与验收记录回填说明）
+- 变异现场演示：`docs/defense/mutation-demo.md` 与 `tools/mutation-demo.mjs`

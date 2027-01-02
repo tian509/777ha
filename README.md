@@ -48,6 +48,7 @@ node tools/plan-check.mjs              # PRD 与迭代计划一致性
 node tools/gate-check.mjs              # 五轮闸门批准有效性
 node tools/ac-coverage.mjs --iter 1    # 1..5 逐轮：AC ↔ 测试 ↔ 证据对齐
 pnpm test                              # 5 个文件 15 条全绿
+node tools/mutation-demo.mjs --case 1-1  # 答辩演示：改坏一处判定→测试变红→写回→SHA256 一致→再跑恢复绿（--all 演示 5 个案例）
 ```
 
 > `ac-coverage` 每次运行会向 `docs/trace/iter-0N.jsonl` 追加一条核验记录（课程留痕设计），复跑后工作区会多出未提交行，属正常。
@@ -62,9 +63,9 @@ pnpm test                              # 5 个文件 15 条全绿
 | `docs/整体迭代计划.md` | 5 轮排期、分工与全课取舍 |
 | `docs/iter-01…05/` | 每轮 `gate.md`（判据闸门，已批准）、`evidence.md`（绿与变异红证据）、`acceptance-record.md`、`peer-review.md`（组间互验，由另一组填写）、`retro.md` |
 | `docs/trace/iter-01…05.jsonl` | 每轮门禁与验收轨迹 |
-| `docs/defense/` | 答辩包：`group-12-packet.md` 答辩前置单、`demo-script.md` 演示脚本、`code-map.md` 代码与 AC 对照 |
+| `docs/defense/` | 答辩包：`group-12-packet.md` 答辩前置单、`demo-script.md` 演示脚本、`code-map.md` 代码与 AC 对照、`mutation-demo.md` 变异演示说明、`peer-review-handoff.md` 组间互验交接单 |
 | `docs/grill/` | 需求盘问记录 |
-| `tools/` | 课程门禁脚本：plan-check、gate-check、ac-coverage、approve、spot-check 等 |
+| `tools/` | 课程门禁脚本：plan-check、gate-check、ac-coverage、approve、spot-check 等；`mutation-demo.mjs` 为答辩用一键变异演示 |
 | `tests/` | 5 个验收测试文件，全部走原版真实 HTTP 入口，独立端口起原版进程并重置种子库 |
 
 ## 课程流程
