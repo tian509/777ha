@@ -16,4 +16,4 @@
 
 ## 分工
 
-- 判据岗：唐浩泉（两人共同收尾）；集成+门禁岗：简阳；本轮闸门签字为简阳（`docs/iter-05/gate.md`），证据见 `docs/iter-05/evidence.md` 与 `docs/trace/iter-05.jsonl`。
+- 判据岗：唐浩泉（两人共同收尾，闸门签字：简阳）；集成+门禁岗：简阳；证据见 `docs/iter-05/evidence.md` 与 `docs/trace/iter-05.jsonl`。
